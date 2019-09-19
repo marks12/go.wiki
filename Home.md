@@ -31,43 +31,43 @@
   - [Эффективный Go](https://golang.org/doc/effective_go.html) поможет вам изучить как писать характерный (идиоматический) код Go.
   - [Go стандартная библиотека документации](https://golang.org/pkg/) ознакомьтесь со стандратной библиотекой документации.
   - [Использование онлайн-площадки тестирования Go](http://play.golang.org) проверить Go программы в браузере.
-  - Still not convinced? Check out this list of [Go Users](GoUsers) and a few of their [Success stories](SuccessStories). We've also assembled a long list of reasons [why you should give Go a try](whygo).
-  - Read about the companies which have [switched from other languages to Go](https://github.com/golang/go/wiki/FromXToGo).
+  - Все еще не убежден? Посмотрите список [Go Users](GoUsers) и несколько историй успеха [Success stories](SuccessStories). Мы также собрали длинный список причин [почему вы должны попробовать Go](whygo).
+  - Читайте о компаниях которые [переключились с других языков на Go](https://github.com/golang/go/wiki/FromXToGo).
 
-##  Working with Go
+##  Работа с Go
 
-Ready to write some Go code of your own? Here are a few links to help you  get started.
+Готовы писать Go код самостоятельно? Ниже несколько ссылок, которые помогут вам начать.
 
-  - Install and Setup your Environment
-    - Start here: [Official Installation Documentation](https://golang.org/doc/install)
-    -  If you prefer to install from source, [read this first](https://golang.org/doc/install/source).
-      - [InstallFromSource](InstallFromSource) - Additional tips on source installs.
-    - Windows user? [Install and configure Go, Git and Atom for Windows](https://github.com/abourget/getting-started-with-golang)
-    - Mac user? [How I start - Go](https://howistart.org/posts/go/1) - A step-by-step guide to installing Go and building your first web service.
-    - Having installation problems? [InstallTroubleShooting](InstallTroubleShooting)
-    - Make sure you have your [$GOPATH environment variable set correctly](https://golang.org/doc/install/source#gopath)
-      - If you need additional tips on using [$GOPATH, go here](GOPATH).
-    - [MultipleGoRoots](MultipleGoRoots) - More advanced information on working with multiple go installations and the `$GOROOT` variable.
-  - [Go IDEs and Editors](IDEsAndTextEditorPlugins) - Information on how to use your favorite editor with Go.
-  - [Tools for working with Go code](CodeTools) - Formatting, linting, vetting, refactoring, navigation and visualization.
-  - Finding Go Libraries and Packages
-    - Start here: [Go open source projects](Projects).
-    - Search for Go packages: [godoc.org](http://godoc.org)
-    - Visualization of the [Go open source package graph](https://anvaka.github.io/pm/#/galaxy/gosearch?l=1)
-  - [Managing your dependencies](PackageManagementTools) - An overview of the tools you can use to manage third-party packages (vendoring).
-  - Publishing Go Packages as Open Source
-    - Getting ready to publish your package? [Start here.](PackagePublishing)
-    - [The Go Checklist](https://github.com/matttproud/gochecklist) - A comprehensive guide for publishing a project.
-    - [How to layout your GitHub repo](GitHubCodeLayout) to make it easy to for other Go programmers to use with the `go get` command.
-    - [Go Package, Go](https://johnsto.co.uk/blog/go-package-go) - A few recommendations for making Go packages easy to use.
+  - Установка и настройка окружения
+    - Начните здесь: [Официальная документация по установке](https://golang.org/doc/install)
+    -  Если вы предпочитаете устанавливать из исходников, [сначала прочтите это](https://golang.org/doc/install/source).
+      - [InstallFromSource](InstallFromSource) - ДОполнительные советы по установке из исходников.
+    - Вы пользователь Windows? [Установите и настройте Go, Git и Atom для Windows](https://github.com/abourget/getting-started-with-golang)
+    - Пользователь Mac? [Как начать с Go](https://howistart.org/posts/go/1) - Пошаговое руководство по установке  Go и создания вашего первого веб сервиса.
+    - Есть проблемы с установкой? [InstallTroubleShooting](InstallTroubleShooting)
+    - Убедитель что у вас есть [$GOPATH окружение и переменные установлены корректно](https://golang.org/doc/install/source#gopath)
+      - Если вам нужны допольнительные советы по использованию [$GOPATH, переходите](GOPATH).
+    - [MultipleGoRoots](MultipleGoRoots) - Больше дополнительной информации по работе с несколькими go установка ми и `$GOROOT` переменными.
+  - [Go IDEs и редакторы](IDEsAndTextEditorPlugins) - Информация о том как использовать привычные редакторы для Go.
+  - [Утилиты для работы с Go кодом](CodeTools) - Форматирование, стандартизация (linting), проверка, рефакторинг, навигация и визуализация.
+  - Поиск Go библиотек и пакетов
+    - Начните здесь: [Go проект с открытым исходны кодом](Projects).
+    - Поиск Go пакетов: [godoc.org](http://godoc.org)
+    - Визуализация [Go open source package graph](https://anvaka.github.io/pm/#/galaxy/gosearch?l=1)
+  - [Управление вашими зависимостями](PackageManagementTools) - Обзор инструментов, которые вы можете использовать для управления сторонними пакетами (vendoring).
+  - Публикация Go пакетов и кода
+    - Готовы опубликовать пакет? [Начните здесь.](PackagePublishing)
+    - [Go контрольный список](https://github.com/matttproud/gochecklist) - Комплексная инстркция для публикации проекта.
+    - [Как расположить элементы GitHub репы](GitHubCodeLayout) сделайте это простым и понятным для других Go испльзующих `go get` команду.
+    - [Go Package, Go](https://johnsto.co.uk/blog/go-package-go) - Несколько рекомендация по подготовке Go пакетов для легкого использования.
 
-## Learning more about Go
+## Изучить больше о Go
 
-Once you have an overview of the language, here are resources you can use to learn more.
+Если у вас есть обзор языка, вот ресурсы, которые вы можете использовать, чтобы узнать больше.
 
-  - [Learning Go](Learn) - A collection of resources for learning Go - beginner to advanced.
-    - [Best Practices for a New Go Developer](https://medium.com/@IndianGuru/best-practices-for-a-new-go-developer-8660384302fc) - Insights from Go community members.
-    - [Server programming](LearnServerProgramming) - Building web, mobile, and API servers.
+  - [Learning Go](Learn) - коллекция ресурсов для изучения Go - от начинающего к профессионалу.
+    - [Лучшие практики для новых Go разработчиков](https://medium.com/@IndianGuru/best-practices-for-a-new-go-developer-8660384302fc) - Советы от членов сообщества Go.
+    - [Серверное программирование](LearnServerProgramming) - Building web, mobile, and API servers.
     - [More on concurrency](LearnConcurrency)
     - [More on error handling](LearnErrorHandling)
     - [More on testing](LearnTesting)
