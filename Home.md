@@ -67,48 +67,48 @@
 
   - [Learning Go](Learn) - коллекция ресурсов для изучения Go - от начинающего к профессионалу.
     - [Лучшие практики для новых Go разработчиков](https://medium.com/@IndianGuru/best-practices-for-a-new-go-developer-8660384302fc) - Советы от членов сообщества Go.
-    - [Серверное программирование](LearnServerProgramming) - Building web, mobile, and API servers.
-    - [More on concurrency](LearnConcurrency)
-    - [More on error handling](LearnErrorHandling)
-    - [More on testing](LearnTesting)
-    - [More on mobile - Android and iOS](Mobile)
-  - [Books](Books) - A list of Go books that have been published (ebook, paper)
-  - [Blogs](Blogs) - Blogs about Go
-    - [Podcasts](Podcasts) - Podcasts and episodes featuring Go
-  - Videos, Talks and Presentations
-    - [GopherVids](http://gophervids.appspot.com/) is a searchable index of videos about Go.
-    - [GoTalks](GoTalks) - A collection of talks from Go conferences and meetups.
+    - [Серверное программирование](LearnServerProgramming) - Создание web, мобильных и API серверов.
+    - [Подробнее о параллелизме](LearnConcurrency)
+    - [Подробнее об обработке ошибок](LearnErrorHandling)
+    - [Подробнее о тестировании](LearnTesting)
+    - [Подробнее о мобильной разработке - Android и iOS](Mobile)
+  - [Книги](Books) - Список книг р Go, котороые были опубликованы (ebook, paper)
+  - [Блоги](Blogs) - Блоги о Go
+    - [Подкасты](Podcasts) - Подкасты и эпизоды с участием Go
+  - Видео, пазъяснения и презентации
+    - [GopherVids](http://gophervids.appspot.com/) это поисковой индекс видео о Go.
+    - [GoTalks](GoTalks) - Коллекция докладов с Go конференций и митапов.
     - [Screencasts](Screencasts)
-  - [Articles](Articles) - A collection of articles to help you learn more about Go.
-  - [Training](Training) - Free and commercial, online and classroom training for Go.
-  - [University Courses](Courses) - A list of CS programs and classes using Go.    
-  - [Resources for non-English speakers](NonEnglish)
+  - [Статьи](Articles) - Коллекция статей поможет вам больше узнать о Go.
+  - [Тренинги](Training) - Бесплатные и коммерческие, онлайн и очные тренинги о Go.
+  - [Программы университетов](Courses) - Список программ обучения (CS) по использованию Go.    
+  - [Ресурсы для не-English слушателей](NonEnglish)
 
-## The Go Community
+## Сообщество Go
 
-Here are some of the places where you can find Gophers online. To get a sense of what it means to be a member of the Go community, read [Damian Gryski's keynote from the GolankUK 2015 conference](https://medium.com/@dgryski/the-go-community-f0d00e3a19e) or watch [Andrew Gerrand's closing keynote from GopherCon 2015](https://www.youtube.com/watch?v=0ht89TxZZnk).
+Есть несколько мест где вы можете найти гоферов (Gophers) онлайн. Что бы узнать о том, что значить быть членом  Go сообщества, прочтите [заметки Damian Gryski's  с конференции GolankUK 2015](https://medium.com/@dgryski/the-go-community-f0d00e3a19e) или посмотрите [Заключительное выступление Andrew Gerrand на конференции GopherCon 2015](https://www.youtube.com/watch?v=0ht89TxZZnk).
 
 
-- Where Gophers hangout online:
-  - [The Go Forum](https://forum.golangbridge.org/) - An all-purpose discussion forum for the Go community.
-  - [Gophers Slack Channel](http://gophers.slack.com/) - For real-time chat ([request membership](http://blog.gopheracademy.com/gophers-slack-community/)).
-  - [Golang News](http://golangnews.com) - For curated links about Go Programming.
-  - There is also a [/r/golang](http://reddit.com/r/golang) sub-reddit.
-  - On Twitter, follow the [@golang](https://twitter.com/golang) account and keep tabs on the [#golang](https://twitter.com/search?q=%23golang&src=typd) hashtag.
-  - We've also got a landing page on [Stack Overflow](http://stackoverflow.com/tags/go) for Go Q&A.
-  - Matrix enthusiasts are invited to join [#Go:matrix.org](https://riot.im/app/#/room/#Go:matrix.org).
-  - Discord users are welcome at the [Discord Gophers](https://discord.gg/VF92f7M) server. 
-  - Hashnode users talk and write about Go in [Hashnode Go community](https://hashnode.com/n/go).
-- Mailing Lists
-  - The mailing list for Go users is [golang-nuts](https://groups.google.com/forum/#!forum/golang-nuts) - very high traffic.
-    - Before you post, [check to see if it's already been answered](http://stackoverflow.com/tags/go), then read [these tips on how to ask a good question](HowToAsk)
-  - For discussions about the core Go open source project, join [golang-dev](https://groups.google.com/forum/#!forum/golang-dev).
-  - To get just our release announcements, join [golang-announce](https://groups.google.com/forum/#!forum/golang-announce)
-- User Groups & Meetups - There are [Go Meetups in many cities](http://www.meetup.com/find/?allMeetups=false&keywords=golang&radius=Infinity&userFreeform=Sunnyvale%2C+CA&mcId=z94086&mcName=Sunnyvale%2C+CA&sort=recommended&eventFilter=mysugg)
-    - [GoBridge](http://golangbridge.org) - Volunteers helping underrepresented communities to teach technical skills and to foster diversity in Go.
-    - [Women Who Go](http://www.womenwhogo.org/)
-    - See here for [additional information GoUserGroups](GoUserGroups)
-    - [GoDiscourse](https://github.com/godiscourse/godiscourse) - Go Discourse is an open source Go based forum from `hello world`.
+- Где гоферов найти онлайн:
+  - [Go форум](https://forum.golangbridge.org/) - Многоцелевой дискуссионный форум Go сообщества.
+  - [Gophers Slack канал](http://gophers.slack.com/) - Для общения в реальном времени ([запросить членство](http://blog.gopheracademy.com/gophers-slack-community/)).
+  - [Golang новости](http://golangnews.com) - Следить за новостями Go программирования.
+  - Здесь также есть [/r/golang](http://reddit.com/r/golang) sub-reddit.
+  - В Twitter-е, подпишитесь на [@golang](https://twitter.com/golang) учетную запись и следите за [#golang](https://twitter.com/search?q=%23golang&src=typd) хэштегом.
+  - У нас также есть страница на [Stack Overflow](http://stackoverflow.com/tags/go) для Go Q&A.
+  - Любители матрицы приглашаются присоединиться [#Go:matrix.org](https://riot.im/app/#/room/#Go:matrix.org).
+  - Пользователи Discord приветствуются на [Discord Gophers](https://discord.gg/VF92f7M) сервере. 
+  - Пользователи Hashnode говорят и пишут о Go в [Hashnode Go сообществе](https://hashnode.com/n/go).
+- Списки рассылки
+  - Списки рассылки для Go пользователей это [golang-nuts](https://groups.google.com/forum/#!forum/golang-nuts) - очень большой трафик.
+    - Прежде чем писать, [проверьте есть ли уже ответ на](http://stackoverflow.com/tags/go), затем прочтите [эти совета о том как задавать правильные вопросы](HowToAsk)
+  - Для обсуждения ядра Go opensource проекта, присоединяйтесь [golang-dev](https://groups.google.com/forum/#!forum/golang-dev).
+  - Для получения только наших релизных анонсов, присоединяйтесь [golang-announce](https://groups.google.com/forum/#!forum/golang-announce)
+- Группы пользователей и встречи [Go встречи во множестве городов](http://www.meetup.com/find/?allMeetups=false&keywords=golang&radius=Infinity&userFreeform=Sunnyvale%2C+CA&mcId=z94086&mcName=Sunnyvale%2C+CA&sort=recommended&eventFilter=mysugg)
+    - [GoBridge](http://golangbridge.org) - Добровольцы помогают недопредставленным сообществам получать технические навыки и развивать многообразие Go.
+    - [Женскй Go](http://www.womenwhogo.org/)
+    - Посмотрите здесь для получения [дополнительной информации GoUserGroups](GoUserGroups)
+    - [GoDiscourse](https://github.com/godiscourse/godiscourse) - Go Discourse это форум opensource основанный на Go от `hello world`.
 - [Conferences](Conferences) - A list of upcoming and past Go conferences and major events.
 - [Companies using Go](GoUsers) - A comprehensive list of companies using Go throughout the world.
 - Learn more about the [Go Gopher images](Gopher) by Renee French.
